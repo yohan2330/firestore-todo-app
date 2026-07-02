@@ -1,0 +1,25 @@
+name: firestore_todo_app
+description: A Firestore-backed todo app (Mobile App Development, Week 8 CRUD activity).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  # If `flutter pub get` complains about versions, just run:
+  #   flutter pub add cloud_firestore firebase_core
+  # which fetches the latest compatible versions automatically.
+  firebase_core: ^3.6.0
+  cloud_firestore: ^5.4.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
